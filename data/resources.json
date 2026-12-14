@@ -153,7 +153,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Monmouth County",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "allentown-food-pantry",
@@ -166,7 +166,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Western Monmouth & Upper Freehold Area Residents",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-14",
     "area": "Allentown, Upper Freehold, Millstone, and Roosevelt"
   },
   {
@@ -1383,7 +1383,7 @@
     "email": "info@perscholas.org",
     "cost_label": "Free",
     "nj_access": "Age: 18+ (No upper limit)",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "npower-tech-fundamentals",
@@ -1396,7 +1396,7 @@
     "email": "info.nj@npower.org",
     "cost_label": "Free",
     "nj_access": "Age: 18\u201326 (Veteran tracks vary)",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "catalyte-software-development",
@@ -1409,7 +1409,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Age: 18+",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "climb-hire-salesforce",
@@ -1422,7 +1422,7 @@
     "email": "",
     "cost_label": "Free (bash Upfront)",
     "nj_access": "Age: Typically 18\u201324",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "coop-careers-fellowship",
@@ -1435,7 +1435,7 @@
     "email": "recruiting@coopcareers.org",
     "cost_label": "Free",
     "nj_access": "Age: 21+ (within 10 yrs of college graduation)",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "the-knowledge-house-tech",
@@ -1448,7 +1448,7 @@
     "email": "info@theknowledgehouse.org",
     "cost_label": "Free",
     "nj_access": "Age: Varies by track (Youth 16\u201321, Adult 18+)",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "linkedin-jobs",
@@ -2511,7 +2511,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Monmouth County",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "mercy-center-asbury",
@@ -2566,7 +2566,7 @@
     "email": "",
     "cost_label": "Paid Program / Earn While You Learn",
     "nj_access": "Statewide (NJ)",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "forage-virtual-internships",
@@ -2579,7 +2579,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Nationwide / Remote",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "monmouth-county-social-services",
@@ -2592,7 +2592,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Open to All Monmouth County Residents (Income eligibility applies to specific benefit programs)",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-14",
     "area": "Countywide (All 53 Monmouth County Municipalities)"
   },
   {
@@ -2606,7 +2606,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Monmouth County",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "aarp-tax-aide-monmouth",
@@ -2619,7 +2619,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Monmouth County",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "parker-family-health-center",
@@ -2660,7 +2660,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Statewide & Nationwide",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "monmouth-res-crisis-02",
@@ -2673,7 +2673,7 @@
     "email": "",
     "cost_label": "Free Guidance",
     "nj_access": "Statewide (NJ)",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "monmouth-county-ymca",
@@ -2686,7 +2686,7 @@
     "email": "",
     "cost_label": "Sliding-Scale / Financial Assistance Available",
     "nj_access": "Monmouth County",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "monmouth-county-park-system",
@@ -2699,7 +2699,7 @@
     "email": "",
     "cost_label": "Free Entry / Low-Cost Programs",
     "nj_access": "Monmouth County",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "monmouth-res-crisis-03",
@@ -2712,7 +2712,7 @@
     "email": "",
     "cost_label": "Free",
     "nj_access": "Statewide (NJ)",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "monmouth-county-library-system",
@@ -2740,7 +2740,7 @@
     "email": "",
     "cost_label": "Notice",
     "nj_access": "Countywide",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-14"
   },
   {
     "id": "community-national-fund-for-women",
